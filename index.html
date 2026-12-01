@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your next unforgettable India getaway with GoVibez. Explore handpicked destinations and thoughtfully planned travel packages.">
+  <title>GoVibez | Find your kind of somewhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+      <a class="navbar-brand brand" href="./index.html"><span class="brand-mark"><i class="bi bi-compass-fill"></i></span>GoVibez<span class="brand-period">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./destinations.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="./packages.html">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="./About.html">About us</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm rounded-pill px-4" href="./booking.html">Plan a trip <i class="bi bi-arrow-up-right ms-1"></i></a>
+         <div class="navbar-auth-actions ms-lg-3">
+          <a class="btn btn-outline-dark btn-sm rounded-pill px-3" href="./SingnIn.html">Sign in</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-carousel carousel slide" id="homeCarousel" data-bs-ride="carousel" data-bs-interval="6000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Himalayan escape"></button>
+        <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1" aria-label="Coastal escape"></button>
+        <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2" aria-label="Lakeside escape"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" class="hero-image" alt="Sunrise over a dramatic Himalayan mountain valley">
+          <div class="hero-shade"></div>
+          <div class="container hero-content"><span class="eyebrow eyebrow-light"><i class="bi bi-stars me-2"></i>Made for your next story</span><h1>Find your kind<br>of <em>somewhere.</em></h1><p>Unhurried escapes, local favourites and the little moments you’ll remember long after the journey.</p><a class="btn btn-primary btn-lg rounded-pill px-4" href="./destinations.html">Explore destinations <i class="bi bi-arrow-right ms-2"></i></a></div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" class="hero-image" alt="Colourful beach huts and coastline in Goa">
+          <div class="hero-shade"></div>
+          <div class="container hero-content"><span class="eyebrow eyebrow-light"><i class="bi bi-sun me-2"></i>Take the scenic route</span><h1>More sunsets.<br>Less <em>scrolling.</em></h1><p>Discover thoughtful trips across India, made easy from the very first hello.</p><a class="btn btn-primary btn-lg rounded-pill px-4" href="./packages.html">Find your escape <i class="bi bi-arrow-right ms-2"></i></a></div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" class="hero-image" alt="Peaceful alpine lake surrounded by green mountains">
+          <div class="hero-shade"></div>
+          <div class="container hero-content"><span class="eyebrow eyebrow-light"><i class="bi bi-heart me-2"></i>Collect moments, not things</span><h1>A little closer<br>to <em>wonder.</em></h1><p>Find the right place, the right pace and a trip that feels like yours.</p><a class="btn btn-primary btn-lg rounded-pill px-4" href="./booking.html">Start planning <i class="bi bi-arrow-right ms-2"></i></a></div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev" aria-label="Previous slide"><span class="carousel-control-prev-icon"></span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next" aria-label="Next slide"><span class="carousel-control-next-icon"></span></button>
+    </section>
+
+    <section class="search-wrap container" aria-label="Find a destination">
+      <form class="search-panel" id="homeSearchForm">
+        <div class="search-intro"><span class="search-icon"><i class="bi bi-search"></i></span><div><strong>Where to next?</strong><small>Find a place that feels like you</small></div></div>
+        <label class="visually-hidden" for="homeDestinationSearch">Search destinations</label>
+        <input id="homeDestinationSearch" class="form-control search-input" type="search" placeholder="Try Goa, Kashmir, Kerala..." autocomplete="off">
+        <button class="btn btn-primary rounded-pill px-4" type="submit">Search trips <i class="bi bi-arrow-right ms-2"></i></button>
+      </form>
+    </section>
+
+    <section class="section-space container">
+      <div class="section-heading"><div><span class="eyebrow">A few good places</span><h2>Popular destinations</h2><p>Somewhere new is closer than you think.</p></div><a class="text-link" href="./destinations.html">See all destinations <i class="bi bi-arrow-up-right"></i></a></div>
+      <div class="row g-4" id="homeDestinations"></div>
+    </section>
+
+    <section class="section-space section-tint">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow">The good stuff, sorted</span><h2>Trips worth taking</h2><p>Handpicked escapes with the details already taken care of.</p></div><a class="text-link" href="./packages.html">Browse all packages <i class="bi bi-arrow-up-right"></i></a></div>
+        <div class="row g-4" id="homePackages"></div>
+      </div>
+    </section>
+
+    <section class="section-space container">
+      <div class="why-panel">
+        <div class="why-photo"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Traveller exploring a historic Indian palace" loading="lazy"><div class="photo-note"><i class="bi bi-heart-fill"></i><span>Travel, thoughtfully.</span></div></div>
+        <div class="why-copy"><span class="eyebrow">The GoVibez difference</span><h2>Good trips start with good people.</h2><p>We bring local know-how and thoughtful planning together, so you can spend less time figuring it out and more time being there.</p>
+          <div class="benefit-list"><div><span class="benefit-icon"><i class="bi bi-person-check"></i></span><span><strong>People who know the place</strong><small>Local insight makes every day more meaningful.</small></span></div><div><span class="benefit-icon"><i class="bi bi-sliders"></i></span><span><strong>Plans that fit your pace</strong><small>Flexible itineraries, never one-size-fits-all.</small></span></div><div><span class="benefit-icon"><i class="bi bi-chat-heart"></i></span><span><strong>Here when you need us</strong><small>Real support before, during and after your trip.</small></span></div></div>
+          <a class="btn btn-outline-dark rounded-pill px-4 mt-4" href="./About.html">Meet GoVibez <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band"><div class="container stats-grid"><div><strong>15+</strong><span>beautiful places</span></div><div><strong>4.9<small>/5</small></strong><span>traveller rating</span></div><div><strong>1,200+</strong><span>happy explorers</span></div><div><strong>24/7</strong><span>human support</span></div></div></section>
+
+    <section class="section-space container">
+      <div class="section-heading"><div><span class="eyebrow">Notes from the road</span><h2>They came back smiling</h2><p>The best part of our work is hearing how the trip felt.</p></div></div>
+      <div class="row g-4">
+        <div class="col-md-4"><article class="testimonial-card"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Everything felt easy, but never over-planned. Our guide found the loveliest little café in Udaipur.”</p><div class="reviewer"><span class="avatar">AP</span><span><strong>Ananya P.</strong><small>Udaipur · October 2025</small></span></div></article></div>
+        <div class="col-md-4"><article class="testimonial-card"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“We could actually relax knowing someone was there if we needed help. Kerala was pure magic.”</p><div class="reviewer"><span class="avatar avatar-peach">RK</span><span><strong>Rohan K.</strong><small>Kerala · December 2025</small></span></div></article></div>
+        <div class="col-md-4"><article class="testimonial-card"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“The whole family had a brilliant time. The itinerary gave us space to explore at our own pace.”</p><div class="reviewer"><span class="avatar avatar-blue">SM</span><span><strong>Sarah M.</strong><small>Goa · January 2026</small></span></div></article></div>
+      </div>
+    </section>
+
+    <section class="container section-space pt-0"><div class="promo-banner"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Golden evening light falling across a scenic mountain landscape" loading="lazy"><div class="promo-shade"></div><div class="promo-content"><span class="eyebrow eyebrow-light">Your next chapter is calling</span><h2>Make room for a little wonder.</h2><p>Tell us what you love. We’ll help you plan the rest.</p><a class="btn btn-light rounded-pill px-4" href="./booking.html">Let’s plan your trip <i class="bi bi-arrow-right ms-2"></i></a></div></div></section>
+  </main>
+  
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a class="brand brand-light" href="./index.html">
+                    <span class="brand-mark"><i class="bi bi-compass-fill"></i></span>GoVibez<span
+                        class="brand-period">.</span></a>
+                <p>Find your kind of somewhere.<br>Thoughtful tripsacross India.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="./destinations.html">Destinations</a>
+                <a href="./packages.html">Travel packages</a>
+                <a href="./booking.html">Plan a trip</a>
+            </div>
+            <div>
+                <h3>GoVibez</h3><a href="./About.html">About us</a>
+                <a href="./contact.html">Contact</a>
+                <a href="./contact.html">Travel support</a>
+            </div>
+            <div class="footer-contact">
+                <h3>Say hello</h3>
+                <a href="mailto:hello@govibez.in">hello@govibez.in</a>
+                <p><i class="bi bi-telephone me-2"></i>+91 98765 43210</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.facebook.com/" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 GoVibez. All rights reserved.</span><span>Made for the joy of
+                getting there
+                <i class="bi bi-heart-fill"></i></span>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
